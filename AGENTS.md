@@ -1,5 +1,9 @@
 This is an Expo/React Native mobile application. Prioritize mobile-first patterns, performance, and cross-platform compatibility.
 
+## This project
+
+Read `ARCHITECTURE.md` first: it maps every feature folder and the rules for where code goes. In short: routes in `src/app/` are one-line re-exports, each feature in `src/features/<name>/` owns its screens, hooks, logic and data, and every screen is built from `src/shared/ui` with values from `src/shared/theme`. Run `npm test` and `npx tsc --noEmit` before calling work done.
+
 ## Expo has changed — do not trust your training data
 
 Expo ships breaking changes every SDK release. APIs you remember are likely renamed, moved, or removed. Before writing any code that touches an Expo, EAS, or React Native API:
